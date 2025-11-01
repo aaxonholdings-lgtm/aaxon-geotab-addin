@@ -1,0 +1,15 @@
+{
+  "name": "Aaxon Geotab API Test",
+  "supportEmail": "timb@aaxon.com",
+  "version": "1.0.0",
+  "items": [
+    {
+      "url": "index.html",
+      "path": "AddIns/",
+      "menuName": {
+        "en": "Aaxon API Test"
+      }
+    }
+  ],
+  "isSigned": false
+}
